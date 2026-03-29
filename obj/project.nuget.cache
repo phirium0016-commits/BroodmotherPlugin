@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qx8x0rDfm00=",
+  "success": true,
+  "projectFilePath": "C:\\Program Files\\Divine\\Copilote Plugins\\BroodmotherPlugin\\BroodmotherPlugin.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\W\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\W\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

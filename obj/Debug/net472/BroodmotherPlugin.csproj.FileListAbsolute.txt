@@ -1,0 +1,5 @@
+C:\Program Files\Divine\Copilote Plugins\BroodmotherPlugin\obj\Debug\net472\BroodmotherPlugin.csproj.AssemblyReference.cache
+C:\Program Files\Divine\Copilote Plugins\BroodmotherPlugin\obj\Debug\net472\BroodmotherPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files\Divine\Copilote Plugins\BroodmotherPlugin\obj\Debug\net472\BroodmotherPlugin.AssemblyInfoInputs.cache
+C:\Program Files\Divine\Copilote Plugins\BroodmotherPlugin\obj\Debug\net472\BroodmotherPlugin.AssemblyInfo.cs
+C:\Program Files\Divine\Copilote Plugins\BroodmotherPlugin\obj\Debug\net472\BroodmotherPlugin.csproj.CoreCompileInputs.cache
